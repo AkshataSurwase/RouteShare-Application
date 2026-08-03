@@ -1,0 +1,141 @@
+.offer-form {
+
+  background-color: #f9fbf9;
+
+  border: 1px solid #d8e6d8;
+
+  border-radius: 8px;
+
+  padding: 20px;
+
+}
+
+
+
+.form-grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
+  gap: 14px;
+
+}
+
+
+
+.form-field {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 4px;
+
+  font-size: 13px;
+
+  color: #2e3b2e;
+
+}
+
+
+
+.form-field-wide {
+
+  grid-column: 1 / -1;
+
+}
+
+
+
+.form-field span {
+
+  font-weight: 600;
+
+}
+
+
+
+.form-field input,
+
+.form-field select {
+
+  padding: 8px 10px;
+
+  border: 1px solid #c8d4c8;
+
+  border-radius: 6px;
+
+  font-size: 14px;
+
+  background-color: #ffffff;
+
+  outline: none;
+
+}
+
+
+
+.form-field input:focus,
+
+.form-field select:focus {
+
+  border-color: #2e7d32;
+
+  box-shadow: 0 0 0 2px rgba(46, 125, 50, 0.15);
+
+}
+
+
+
+.form-hint {
+
+  color: #6e856e;
+
+  font-size: 11px;
+
+}
+
+
+
+.form-error {
+
+  color: #c62828;
+
+  font-size: 12px;
+
+}
+
+
+
+.form-actions {
+
+  display: flex;
+
+  justify-content: flex-end;
+
+  gap: 10px;
+
+  margin-top: 18px;
+
+}
+
+
+
+.form-today-note {
+
+  margin: 16px 0 0;
+
+  padding: 10px 14px;
+
+  background-color: #e8f5e9;
+
+  border: 1px solid #c8e6c9;
+
+  border-radius: 6px;
+
+  color: #1b5e20;
+
+  font-size: 13px;
+
+}

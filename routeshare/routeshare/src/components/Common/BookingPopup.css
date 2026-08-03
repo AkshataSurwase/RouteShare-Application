@@ -1,0 +1,191 @@
+.popup-overlay {
+
+  position: fixed;
+
+  inset: 0;
+
+  background-color: rgba(0, 0, 0, 0.5);
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  z-index: 1000;
+
+  padding: 16px;
+
+}
+
+
+
+.popup-card {
+
+  background-color: #ffffff;
+
+  width: 100%;
+
+  max-width: 460px;
+
+  border-radius: 10px;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+
+  padding: 24px 24px 20px;
+
+}
+
+
+
+.popup-header {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  margin-bottom: 6px;
+
+}
+
+
+
+.popup-header h3 {
+
+  margin: 0;
+
+  color: #1b5e20;
+
+}
+
+
+
+.popup-close {
+
+  background: none;
+
+  border: none;
+
+  font-size: 26px;
+
+  line-height: 1;
+
+  cursor: pointer;
+
+  color: #555;
+
+}
+
+
+
+.popup-close:hover {
+
+  color: #000;
+
+}
+
+
+
+.popup-offer-summary {
+
+  margin: 0 0 14px;
+
+  font-size: 13px;
+
+  color: #555;
+
+  background-color: #f4f8f4;
+
+  padding: 8px 10px;
+
+  border-radius: 6px;
+
+}
+
+
+
+.popup-form {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 12px;
+
+}
+
+
+
+.popup-field {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 4px;
+
+  font-size: 13px;
+
+  color: #2e3b2e;
+
+}
+
+
+
+.popup-field span {
+
+  font-weight: 600;
+
+}
+
+
+
+.popup-field input {
+
+  padding: 8px 10px;
+
+  border: 1px solid #c8d4c8;
+
+  border-radius: 6px;
+
+  font-size: 14px;
+
+  outline: none;
+
+}
+
+
+
+.popup-field input:focus {
+
+  border-color: #2e7d32;
+
+  box-shadow: 0 0 0 2px rgba(46, 125, 50, 0.15);
+
+}
+
+
+
+.popup-error {
+
+  color: #c62828;
+
+  font-size: 12px;
+
+}
+
+
+
+.popup-actions {
+
+  display: flex;
+
+  justify-content: flex-end;
+
+  gap: 10px;
+
+  margin-top: 6px;
+
+}

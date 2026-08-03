@@ -1,0 +1,183 @@
+.filter-bar {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 10px;
+
+  align-items: center;
+
+  background-color: #f9fbf9;
+
+  padding: 12px 14px;
+
+  border: 1px solid #d8e6d8;
+
+  border-radius: 8px;
+
+  width: 100%;
+  box-sizing: border-box;
+
+
+}
+
+
+
+.filter-input {
+
+  padding: 8px 10px;
+
+  border: 1px solid #c8d4c8;
+
+  border-radius: 6px;
+
+  font-size: 13px;
+
+  background-color: #ffffff;
+
+  outline: none;
+
+  min-width: 140px;
+
+}
+
+
+
+.filter-input:focus {
+
+  border-color: #2e7d32;
+
+  box-shadow: 0 0 0 2px rgba(46, 125, 50, 0.15);
+
+}
+
+
+
+.filter-search {
+
+  flex: 1;
+
+  min-width: 220px;
+
+}
+
+
+
+.filter-seats {
+
+  width: 110px;
+
+  min-width: 0;
+
+}
+
+
+
+.results-summary {
+
+  margin: 0;
+
+  font-size: 13px;
+
+  color: #6e856e;
+
+}
+
+
+
+.clickable-row .row-link {
+
+  color: #1b5e20;
+
+  text-decoration: none;
+
+  font-weight: 600;
+
+}
+
+
+
+.clickable-row .row-link:hover {
+
+  text-decoration: underline;
+
+}
+
+
+
+.seat-buttons {
+
+  display: flex;
+
+  gap: 4px;
+
+  flex-wrap: wrap;
+
+}
+
+
+
+.seat-btn {
+
+  width: 26px;
+
+  height: 22px;
+
+  border: 1px solid #1b5e20;
+
+  background-color: #4caf50;
+
+  color: #ffffff;
+
+  font-size: 12px;
+
+  font-weight: 700;
+
+  border-radius: 3px;
+
+  cursor: pointer;
+
+  transition: transform 0.1s ease, background-color 0.15s ease;
+
+}
+
+
+
+.seat-btn:hover {
+
+  background-color: #2e7d32;
+
+  transform: translateY(-1px);
+
+}
+
+
+
+.seat-full {
+
+  display: inline-block;
+
+  padding: 2px 8px;
+
+  background-color: #fdecea;
+
+  color: #c62828;
+
+  border-radius: 3px;
+
+  font-size: 12px;
+
+  font-weight: 600;
+
+}
+
+
+
+.route-cell {
+
+  max-width: 220px;
+
+  white-space: normal;
+
+}
