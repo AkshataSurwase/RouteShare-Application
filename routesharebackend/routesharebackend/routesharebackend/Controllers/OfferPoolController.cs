@@ -37,26 +37,6 @@ namespace routesharebackend.Controllers
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
         // GET : api/OfferPool/5
         [HttpGet("{id}")]
         public IActionResult GetOffer(int id)
